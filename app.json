@@ -4,12 +4,14 @@
     "slug": "ExpoAssignment",
     "version": "1.0.0",
     "orientation": "portrait",
+    "entryPoint": "./App.tsx",
     "icon": "./assets/images/icon.png",
     "scheme": "expoassignment",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.ExpoAssignment"
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +21,12 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.anonymous.ExpoAssignment",
+      "permissions": [
+        "NOTIFICATIONS",
+        "NOTIFICATIONS"
+      ]
     },
     "web": {
       "output": "static",
@@ -38,11 +45,38 @@
             "backgroundColor": "#000000"
           }
         }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/favicon.png",
+          "color": "#ffffff",
+          "sounds": []
+        }
+      ],
+      [
+        "expo-video",
+        {
+          "supportsBackgroundPlayback": true,
+          "supportsPictureInPicture": true
+        }
       ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "52bfc43c-36c4-47f0-aa0e-e54b77c59f5b"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/52bfc43c-36c4-47f0-aa0e-e54b77c59f5b"
     }
   }
 }
